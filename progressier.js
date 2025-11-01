@@ -1,0 +1,1 @@
+importScripts("https://progressier.app/tO0rwnsP43VUgS9yyZHf/sw.js");
